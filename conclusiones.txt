@@ -1,0 +1,26 @@
+CONCLUSIONES Y CONSIDERACIONES TÉCNICAS
+
+Durante el desarrollo de la prueba de automatización E2E se logró validar de manera
+exitosa el flujo completo de compra en la plataforma Demoblaze, cumpliendo con todos
+los criterios establecidos en el enunciado del ejercicio.
+
+El uso de Cypress permitió una implementación eficiente y confiable del flujo E2E,
+destacando su facilidad de configuración, ejecución rápida y capacidad para interactuar
+con elementos dinámicos del navegador.
+
+Se aplicó el uso de fixtures para la gestión de datos de prueba, lo cual representa una
+buena práctica en automatización al evitar el hardcodeo de información y facilitar la
+escalabilidad de los escenarios automatizados.
+
+Uno de los principales retos identificados fue la gestión de las alertas del navegador
+generadas al agregar productos al carrito, las cuales fueron manejadas correctamente
+dentro del flujo automatizado para garantizar la estabilidad de la prueba.
+
+Desde una perspectiva de calidad, la automatización desarrollada permite detectar
+regresiones funcionales en el proceso de compra, reduciendo riesgos en producción y
+asegurando una mejor experiencia de usuario final.
+
+Como mejoras futuras, se recomienda la implementación del patrón Page Object Model
+para una mayor modularidad del código, así como la integración del proyecto dentro de
+un pipeline de integración continua (CI/CD) para la ejecución automática de pruebas
+en cada despliegue.
